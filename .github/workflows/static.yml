@@ -12,7 +12,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v2
       - run: npm install --frozen-lockfile # run install script
-      - run: npm build # run build script
+      - run: npm run build # run build script
       # npm version:
       #- run: npm ci
       #- run: npm run build
