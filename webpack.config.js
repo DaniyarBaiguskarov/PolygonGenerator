@@ -6,7 +6,7 @@ export default {
     entry: './main.js',
     output: {
         filename: 'bundle.js',
-        path: path.resolve(dir, 'dist'),
+        path: path.resolve(dir, 'build'),
       },
       plugins: [
         new HtmlWebpackPlugin({
@@ -40,7 +40,7 @@ export default {
     
       devServer: {
         static: {
-          directory: path.join(dir, 'dist'),
+          directory: path.join(dir, 'build'),
         },
         open: true,
       },
